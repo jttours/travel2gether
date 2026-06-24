@@ -82,7 +82,7 @@ travel2gether/
 
 - **Images** are fully self-contained in `images/` (~27 MB) with **no external dependencies**. All were downloaded from the old Wix CDN, given SEO-friendly filenames, resized to max 1920px, and served as **WebP** (73 files) for fast loading. The 13 photos used as social-share previews (`og:image`) are also kept as **JPEG** because LinkedIn/WhatsApp/Facebook link unfurlers don't reliably render WebP. The logo and favicon stay PNG (transparency). Alt text is descriptive for SEO and accessibility.
 - **Email** is still `sales@jttours.com` (from the old brand). Update everywhere if you adopt a new address.
-- **Brand colors** are CSS variables at the top of `css/style.css` — `--teal`, `--orange`, `--navy` — derived from the Travel2Gether logo. Change them in one place to retheme.
+- **Design system — "The Mosaic":** built on the region's mosaic heritage (Madaba map, Byzantine floors, Palestinian craft) and the "connect/together" brand idea. All tokens live at the top of `css/style.css`: palette (`--grout`, `--teal`, `--ember`, `--gold`, `--limestone`), type (`--display` Fraunces, `--body` Hanken Grotesk, `--mono` Spline Sans Mono), and geometry (`--radius`, `--tile`). Change them in one place to retheme. The signature motif is the **tessera** — square tiles, mosaic-band dividers, the 3-tile eyebrow marker, and the homepage hero that assembles from tiles on load (`js/main.js`, respects reduced-motion).
 
 ---
 

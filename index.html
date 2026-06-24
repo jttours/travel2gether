@@ -65,7 +65,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..460&family=Hanken+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" href="images/favicon.png" type="image/png">
 </head>
@@ -112,17 +112,20 @@
 
 <main>
 
-<!-- HERO -->
-<section class="hero" aria-label="Hero: Tailor-made tours in Israel, Jordan and Palestine">
-  <div class="hero__bg" style="background-image:url('images/gethsemane-and-the-church-of-all-nations.webp')" role="img" aria-label="Gethsemane Garden, Jerusalem"></div>
-  <div class="hero__overlay"></div>
-  <div class="hero__content">
-    <p class="hero__eyebrow">Award-Winning DMC &middot; 60+ Years &middot; Israel &middot; Jordan &middot; Palestine</p>
-    <h1 class="hero__title">Journeys That<br><em>Connect</em></h1>
-    <p class="hero__sub">Tailor-made tours and experiences across Israel, Jordan &amp; Palestine — crafted for travel agents, tour operators, and groups worldwide.</p>
-    <div class="hero__actions">
-      <a href="contact.html" class="btn btn--primary">Request a Quote</a>
-      <a href="about.html" class="btn btn--outline-white">Our Story</a>
+<!-- HERO — the mosaic assembles into the Dome of the Rock -->
+<section class="hero hero--home" aria-label="Travel2Gether — journeys that connect">
+  <div class="hero__photo" style="background-image:url('images/the-dome-of-the-rock-jerusalem.webp')" role="img" aria-label="The Dome of the Rock, Jerusalem"></div>
+  <div class="hero__duotone" aria-hidden="true"></div>
+  <div class="hero__mosaic" id="heroMosaic" aria-hidden="true"></div>
+  <div class="hero__panel">
+    <div class="hero__panel-inner">
+      <p class="hero__eyebrow">DMC · Israel / Jordan / Palestine · est. 1964</p>
+      <h1 class="hero__title">Journeys that <em>connect</em></h1>
+      <p class="hero__sub">We assemble tailor-made tours of the Holy Land piece by piece — like a mosaic — for travel agents, operators and groups worldwide.</p>
+      <div class="hero__actions">
+        <a href="contact.html" class="btn btn--primary">Request a quote</a>
+        <a href="about.html" class="btn btn--ghost">Our story</a>
+      </div>
     </div>
   </div>
 </section>
@@ -222,8 +225,8 @@
   </div>
 </section>
 
-<!-- DESTINATIONS -->
-<section class="section section--ivory" aria-labelledby="our-destinations">
+<!-- DESTINATIONS — shown on dark grout so the gaps read as a mosaic -->
+<section class="section section--grout" aria-labelledby="our-destinations">
   <div class="container">
     <p class="label text-center">Where the Feet Take Us</p>
     <h2 class="heading text-center reveal" id="our-destinations" style="margin-bottom:40px">Our <em>Destinations</em></h2>
@@ -304,7 +307,7 @@
 </section>
 
 <!-- WHY TRAVEL2GETHER -->
-<section class="section section--white" aria-labelledby="why-us">
+<section class="section section--petrol" aria-labelledby="why-us">
   <div class="container">
     <p class="label text-center">Why Choose Us</p>
     <h2 class="heading text-center reveal" id="why-us" style="margin-bottom:48px">The Travel2Gether <em>Difference</em></h2>
@@ -376,7 +379,7 @@
   <div class="container">
     <div class="footer__grid">
       <div>
-        <img src="images/logo.png" alt="Travel2Gether" class="footer__logo">
+        <div class="footer__wordmark">Travel<span>2</span>Gether</div>
         <p class="footer__tagline">Award-winning DMC crafting unforgettable tours across Israel, Jordan &amp; Palestine. More than 60 years of creating journeys that connect people to place.</p>
         <p class="footer__contact">&#9993; <a href="mailto:sales@jttours.com">sales@jttours.com</a></p>
         <div class="footer__social">
