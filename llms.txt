@@ -17,12 +17,14 @@ Key facts:
 
 ## Destinations
 
+- [All Destinations](https://www.2travel2gether.com/destinations.html): Overview hub for Israel, Jordan, and Palestine, including combined cross-border journeys.
 - [Israel](https://www.2travel2gether.com/israel.html): Jerusalem Old City, Tel Aviv, Dead Sea, Galilee, Negev Desert, Eilat (Red Sea), Haifa Baha'i Gardens, Masada, Caesarea.
 - [Jordan](https://www.2travel2gether.com/jordan.html): Petra, Wadi Rum, Dead Sea, Roman Jerash, Amman, Aqaba (Red Sea).
 - [Palestine](https://www.2travel2gether.com/palestine.html): Bethlehem (Church of the Nativity), Jericho (world's oldest city), Mount of Temptation, Ramallah, Nablus, Hebron.
 
 ## Experiences
 
+- [All Experiences](https://www.2travel2gether.com/experiences.html): Overview hub of every travel style Travel2Gether designs.
 - [Pilgrimage & Faith](https://www.2travel2gether.com/pilgrimage.html): Protestant, Catholic, Orthodox, and multi-faith programs. Western Wall, Church of the Holy Sepulchre, Jordan River Baptismal Site, Al-Aqsa Mosque & Dome of the Rock, Baha'i Gardens.
 - [Group Tours](https://www.2travel2gether.com/group-tours.html): Well-guided, multilingual group programs for 10 to 500+ travelers, all experience types.
 - [FIT / Personalized Tours](https://www.2travel2gether.com/fit-tours.html): Bespoke itineraries for individuals, couples, and small private groups.
@@ -33,6 +35,14 @@ Key facts:
 - [Culinary](https://www.2travel2gether.com/culinary.html): Market tours, cooking classes, Druze village hospitality, Nablus knafeh, farm-to-table dinners.
 - [Culture & History](https://www.2travel2gether.com/culture-history.html): Jerusalem Old City, Roman Jerash and Caesarea, Petra, Amman Citadel, Palestinian mosaic art.
 - [Agriculture](https://www.2travel2gether.com/agriculture.html): Kibbutz visits, desert farming innovation, drip irrigation, olive harvests, agri-tech tours.
+
+## Itineraries
+
+- [Sample Itineraries](https://www.2travel2gether.com/itineraries.html): Popular multi-day tour ideas — every program is built from scratch and fully customizable.
+  - Classic Holy Land (8 days, Israel & Palestine): Tel Aviv, Caesarea, Galilee, Nazareth, Dead Sea/Masada, Jerusalem, Bethlehem.
+  - Israel & Jordan Combined (10 days): Galilee, Jerusalem, Dead Sea, then Jerash, Petra, and Wadi Rum.
+  - In the Footsteps of Jesus (7-day pilgrimage): Galilee, Nazareth, Jordan River, Jerusalem, Bethlehem.
+  - Jordan Highlights (5 days): Amman, Jerash, Madaba, Mount Nebo, Petra, Wadi Rum, Dead Sea.
 
 ## Company
 

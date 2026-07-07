@@ -62,19 +62,23 @@ travel2gether/
 
 ---
 
-## ⚠️ Before going live — 3 things to update
+## Status & open to-dos
 
-1. **Replace the placeholder domain.** All canonical URLs, Open Graph tags, `sitemap.xml`, and `llms.txt` use `https://travel2gether.github.io/`. Find-and-replace this with your real URL (your GitHub Pages URL, or a custom domain). If you use a custom domain, add a `CNAME` file containing just the domain (e.g. `www.travel2gether.com`).
+- ✅ **Domain live** — `www.2travel2gether.com` (CNAME set; apex→www and http→https redirects verified).
+- ✅ **Contact form wired** — the quote form (`contact.html`) posts to Formspree `f/meebedlv`; submissions email to `sales@jttours.com`.
+- ✅ **Floating "Message us" widget** — on every page (built in `js/main.js` + `css/style.css`). Posts to the same Formspree form. Lets visitors reach us without any phone/WhatsApp number being shown.
+- ✅ **Social-share images** — home/about/contact now use real Holy Land photos for `og:image` (were the small logo).
+- ⏳ **Add real social links.** The footer Facebook / Instagram / LinkedIn links are still `href="#"` placeholders. Update them across all pages once the profile URLs are ready.
 
-2. **Wire up the contact form (Formspree).**
-   - Sign up free at [formspree.io](https://formspree.io) and create a form.
-   - In `contact.html`, replace `YOUR_FORM_ID` in the form `action` with your real form ID:
-     ```html
-     action="https://formspree.io/f/abcde123"
-     ```
-   - Submissions are emailed to you — no server needed.
+### Later: forward "Message us" submissions to WhatsApp (number stays private)
 
-3. **Add real social links.** The footer Facebook / Instagram / LinkedIn links (`href="#"`) are placeholders. Update them across all pages.
+A plain `wa.me/<number>` button exposes the number publicly — we deliberately avoid it. Instead, when a **WhatsApp Business** number is ready:
+
+1. In Formspree, add a webhook/automation on the `f/meebedlv` form (or connect it via Zapier/Make).
+2. Route each submission to the **WhatsApp Business Cloud API** (Meta, or a provider like WATI / 360dialog / Twilio) so it pings the team's WhatsApp.
+3. The visitor still only sees the on-site form — your number is never on the website.
+
+Until then, submissions arrive by email exactly as they do now, so nothing is lost.
 
 ---
 

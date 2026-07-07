@@ -198,7 +198,8 @@ button{font:inherit;background:none;border:none;cursor:pointer;color:inherit}
 .nav__dropdown{display:none;position:absolute;top:calc(100% + 5px);left:0;
   background:var(--grout);min-width:230px;padding:8px 0;
   border-top:3px solid var(--ember);box-shadow:var(--shadow-lg)}
-.nav__item:hover .nav__dropdown{display:block}
+.nav__item:hover .nav__dropdown,
+.nav__item:focus-within .nav__dropdown{display:block}
 .nav__dropdown a{display:block;padding:11px 22px;
   font-family:var(--body);font-size:.86rem;color:rgba(231,222,204,.7);
   transition:color var(--t),background var(--t),padding var(--t)}
@@ -556,7 +557,8 @@ a.card--box:hover .card__title{color:var(--teal)}
   .nav__link{color:rgba(231,222,204,.78)}
   .nav__link::after{display:none}
   .nav__dropdown{position:static;box-shadow:none;border-top:none;background:rgba(255,255,255,.04)}
-  .nav__item:hover .nav__dropdown{display:none}
+  .nav__item:hover .nav__dropdown,
+  .nav__item:focus-within .nav__dropdown{display:none}
   .nav__item.open .nav__dropdown{display:block}
   .nav__cta{margin-left:0!important;margin-top:6px}
 }
@@ -583,4 +585,81 @@ a.card--box:hover .card__title{color:var(--teal)}
     transition-duration:.001ms!important;scroll-behavior:auto!important}
   .hero__mosaic .tess{opacity:0!important}
   .reveal{opacity:1;transform:none}
+}
+
+/* ============================================================
+   FLOATING "MESSAGE US" WIDGET
+   Visitor writes to us; the message is delivered privately to
+   our inbox (and later forwarded to WhatsApp). No number shown.
+   ============================================================ */
+.t2g-chat{position:fixed;right:24px;bottom:24px;z-index:950;font-family:var(--body)}
+
+/* the button */
+.t2g-chat__fab{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:14px 20px;border-radius:var(--radius);
+  background:var(--grad);color:#fff;font-weight:600;font-size:.95rem;
+  box-shadow:var(--shadow-lg);transition:transform var(--t),box-shadow var(--t);
+}
+.t2g-chat__fab:hover{transform:translateY(-2px)}
+.t2g-chat__fab svg{width:22px;height:22px;flex:none;stroke:#fff}
+.t2g-chat__fab-label{white-space:nowrap}
+/* 3-tessera accent on the button edge, echoing the site motif */
+.t2g-chat__fab::before{
+  content:'';width:24px;height:7px;flex:none;
+  background:linear-gradient(90deg,
+    #fff 0 7px, transparent 7px 9px,
+    rgba(255,255,255,.7) 9px 16px, transparent 16px 18px,
+    rgba(255,255,255,.45) 18px 24px);
+}
+
+/* the panel */
+.t2g-chat__panel{
+  position:absolute;right:0;bottom:calc(100% + 14px);width:344px;max-width:calc(100vw - 48px);
+  background:var(--bone);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-lg);overflow:hidden;transform-origin:bottom right;
+  opacity:0;visibility:hidden;transform:translateY(12px) scale(.96);
+  transition:opacity var(--t),transform var(--t),visibility var(--t);
+}
+.t2g-chat[data-open="true"] .t2g-chat__panel{opacity:1;visibility:visible;transform:translateY(0) scale(1)}
+.t2g-chat[data-open="true"] .t2g-chat__fab{transform:translateY(-2px)}
+
+.t2g-chat__head{
+  display:flex;align-items:flex-start;justify-content:space-between;gap:12px;
+  padding:20px 20px 16px;background:var(--grout);color:var(--bone);
+}
+.t2g-chat__title{font-family:var(--display);font-size:1.28rem;font-weight:400;line-height:1.15}
+.t2g-chat__sub{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--teal-hi);margin-top:6px}
+.t2g-chat__close{color:var(--bone);font-size:1.5rem;line-height:1;opacity:.7;transition:opacity var(--t);padding:2px 4px}
+.t2g-chat__close:hover{opacity:1}
+
+.t2g-chat__form{display:flex;flex-direction:column;gap:12px;padding:20px}
+.t2g-chat__form input,.t2g-chat__form textarea{
+  padding:12px 14px;font-family:var(--body);font-size:.92rem;color:var(--ink);
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  transition:border-color var(--t),box-shadow var(--t);outline:none;width:100%;
+}
+.t2g-chat__form textarea{min-height:96px;resize:vertical}
+.t2g-chat__form input:focus,.t2g-chat__form textarea:focus{
+  border-color:var(--teal);box-shadow:0 0 0 3px rgba(21,162,174,.14)}
+.t2g-chat__send{
+  background:var(--grad);color:#fff;font-weight:600;font-size:.95rem;
+  padding:13px 20px;border-radius:var(--radius);transition:opacity var(--t)}
+.t2g-chat__send:hover{opacity:.92}
+.t2g-chat__send:disabled{opacity:.6;cursor:progress}
+.t2g-chat__hint{font-family:var(--mono);font-size:.66rem;letter-spacing:.04em;color:var(--ink-soft);text-align:center}
+.t2g-chat__hint a{color:var(--teal-lo);font-weight:600}
+
+.t2g-chat__success{padding:28px 24px;text-align:center;color:var(--grout)}
+.t2g-chat__success strong{display:block;font-family:var(--display);font-size:1.3rem;margin-bottom:8px}
+.t2g-chat__success .tick{
+  display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;margin-bottom:14px;
+  background:var(--grad);color:#fff;border-radius:var(--radius);font-size:1.4rem}
+
+@media(max-width:520px){
+  .t2g-chat{right:16px;bottom:16px}
+  .t2g-chat__fab-label{display:none}
+  .t2g-chat__fab{padding:14px}
+  .t2g-chat__fab::before{display:none}
 }
