@@ -183,7 +183,8 @@ button{font:inherit;background:none;border:none;cursor:pointer;color:inherit}
 .nav__logo-name,.nav__logo-text{display:none}
 
 .nav__links{display:flex;align-items:center;list-style:none}
-.nav__item{position:relative}
+/* full-height items so the hover area reaches the dropdown with no dead gap */
+.nav__item{position:relative;display:flex;align-items:center;height:82px}
 .nav__link{
   display:block;padding:11px 17px;
   font-family:var(--mono);font-size:.72rem;font-weight:500;
@@ -195,9 +196,11 @@ button{font:inherit;background:none;border:none;cursor:pointer;color:inherit}
 .nav__link:hover,.nav__link.active{color:var(--grout)}
 .nav__link:hover::after,.nav__link.active::after{width:14px}
 
-.nav__dropdown{display:none;position:absolute;top:calc(100% + 5px);left:0;
+.nav__dropdown{display:none;position:absolute;top:100%;left:0;
   background:var(--grout);min-width:230px;padding:8px 0;
   border-top:3px solid var(--ember);box-shadow:var(--shadow-lg)}
+/* invisible hover-bridge so diagonal mouse moves into the menu don't close it */
+.nav__dropdown::before{content:'';position:absolute;bottom:100%;left:0;right:0;height:10px}
 .nav__item:hover .nav__dropdown,
 .nav__item:focus-within .nav__dropdown{display:block}
 .nav__dropdown a{display:block;padding:11px 22px;
@@ -554,9 +557,11 @@ a.card--box:hover .card__title{color:var(--teal)}
     flex-direction:column;padding:14px 0;box-shadow:var(--shadow-lg)}
   .nav__links.open{display:flex}
   .nav__toggle{display:flex}
+  .nav__item{display:block;height:auto}
   .nav__link{color:rgba(231,222,204,.78)}
   .nav__link::after{display:none}
   .nav__dropdown{position:static;box-shadow:none;border-top:none;background:rgba(255,255,255,.04)}
+  .nav__dropdown::before{display:none}
   .nav__item:hover .nav__dropdown,
   .nav__item:focus-within .nav__dropdown{display:none}
   .nav__item.open .nav__dropdown{display:block}
